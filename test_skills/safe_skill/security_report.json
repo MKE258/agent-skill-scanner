@@ -1,0 +1,22 @@
+{
+    "code_security": {
+        "score": 100,
+        "findings": []
+    },
+    "credentials": {
+        "score": 100,
+        "findings": []
+    },
+    "supply_chain": {
+        "score": 100,
+        "findings": []
+    },
+    "operations": {
+        "score": 100,
+        "findings": []
+    },
+    "permission_alignment": {
+        "score": 100,
+        "findings": []
+    }
+}
